@@ -1,0 +1,51 @@
+{
+  "contribution_type": 52,
+  "portal": "https://portal.genlayer.foundation/submit-contribution/",
+  "ready_to_paste": {
+    "project_name": "PolicySentinel",
+    "main_tag": "Intelligent Contracts",
+    "main_tag_note": "Best available topical label. Confirm the Portal dropdown before submitting; do not invent a missing option.",
+    "intro": "Studionet contract: validators fetch a policy or robots page and settle a proposed action by consensus. The stored verdict is that result, not a keyword table. Not legal advice.",
+    "description": "PolicySentinel settles a proposed action against an official policy, terms, or robots.txt page on GenLayer.\n\nA case freezes an https policy URL and a proposed action. Validators render that page, decide, and agree through gl.eq_principle.prompt_comparative. The contract stores only the agreed PERMITTED, PROHIBITED, or AMBIGUOUS verdict. It does not map hostnames or keywords to an outcome,\n\nStudionet 61999 contract 0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3. Deploy 0xcbab56c325e662d9f2913b92c8b3a9032c791377fd5a28dc608f7ba0adb515b5: FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nLive read-back: ps-1 generic crawler may fetch /downloads/ SETTLED PERMITTED (0x43f2080617c98dbf30a8c39f01b87fba8cc03995adb7195d697b99ce8a778a12). ps-2 HTTrack may fetch any path SETTLED PROHIBITED (0x6bbce32df7300dcef4bde9e9cdc179cb0588e98ea5c24ae02c0a4cbe7804b69b). Both writes FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nNot legal advice. Repo ytao7420-cmyk/policy-sentinel.",
+    "website": "https://explorer-studio.genlayer.com/address/0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3",
+    "github_repository": "https://github.com/ytao7420-cmyk/policy-sentinel",
+    "how_to_steps": "1. Open https://explorer-studio.genlayer.com/address/0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3 and confirm chain 61999.\n2. Confirm deploy 0xcbab56c325e662d9f2913b92c8b3a9032c791377fd5a28dc608f7ba0adb515b5 is FINALIZED / MAJORITY_AGREE.\n3. Confirm consensus writes 0x43f2080617c98dbf30a8c39f01b87fba8cc03995adb7195d697b99ce8a778a12 (PERMITTED) and 0x6bbce32df7300dcef4bde9e9cdc179cb0588e98ea5c24ae02c0a4cbe7804b69b (PROHIBITED) are FINALIZED / MAJORITY_AGREE.\n4. Open https://github.com/ytao7420-cmyk/policy-sentinel and read contracts/policy_sentinel.py: adjudicate uses web.render, exec_prompt, and prompt_comparative; the stored verdict comes from that agreed JSON.\n5. Reproduce tests: python3 -m unittest discover -s tests -p 'test_*.py' -v.",
+    "expected_verification_results": "get_case shows ps-1 SETTLED PERMITTED and ps-2 SETTLED PROHIBITED from Studionet read-back. Both adjudicate transactions are FINALIZED with MAJORITY_AGREE and leader SUCCESS. The contract source has no hostname or keyword matrix.",
+    "contract_explorer": "https://explorer-studio.genlayer.com/address/0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3"
+  },
+  "character_counts": {
+    "intro": {
+      "chars": 177,
+      "limit": 180,
+      "remaining": 3,
+      "within_limit": true
+    },
+    "description": {
+      "chars": 958,
+      "limit": 1000,
+      "remaining": 42,
+      "within_limit": true
+    },
+    "expected_verification_results": {
+      "chars": 229,
+      "limit": 500,
+      "remaining": 271,
+      "within_limit": true
+    }
+  },
+  "evidence": [
+    {
+      "kind": "GitHub Repository",
+      "url": "https://github.com/ytao7420-cmyk/policy-sentinel"
+    },
+    {
+      "kind": "Contract explorer",
+      "url": "https://explorer-studio.genlayer.com/address/0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3"
+    }
+  ],
+  "warnings": [
+    "Do not modify or resubmit Witnessboard, ReleaseProof, git-escrow-court, or licensegate.",
+    "Keep the not-legal-advice disclaimer.",
+    "Confirm the GitHub repository is public on main before submitting."
+  ]
+}

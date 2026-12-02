@@ -1,0 +1,184 @@
+{
+  "project": "PolicySentinel",
+  "verifiedAt": "2026-12-02 11:26:16 (Asia/Shanghai, UTC+8)",
+  "deployment": {
+    "project": "PolicySentinel",
+    "network": "studionet",
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "explorer": "https://explorer-studio.genlayer.com",
+    "contractAddress": "0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3",
+    "deploymentTx": "0xcbab56c325e662d9f2913b92c8b3a9032c791377fd5a28dc608f7ba0adb515b5",
+    "deploymentStatus": {
+      "statusName": "FINALIZED",
+      "result_name": "MAJORITY_AGREE",
+      "lifecycle": {
+        "state": "finalized",
+        "outcome": "accepted"
+      },
+      "leader_execution_result": "SUCCESS",
+      "votes": [
+        "AGREE",
+        "AGREE",
+        "AGREE",
+        "AGREE",
+        "IDLE"
+      ]
+    },
+    "deployer": "0xcd1DabF73cC80EDeE8BA664c34A5d636b6e407f9",
+    "contractSourceSha256": "b3da7438904fb4659daf14707486108ec16e0549188394dca7ba8e853e00740c",
+    "verifiedAt": "2026-12-02 11:26:16 (Asia/Shanghai, UTC+8)",
+    "cases": [
+      {
+        "id": "ps-1",
+        "openTx": "0x3500cbeabc6b034d059a5829646fbc75915fae8629b19999efba11eb3ce48f55",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x43f2080617c98dbf30a8c39f01b87fba8cc03995adb7195d697b99ce8a778a12",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "votes": [
+          "AGREE",
+          "IDLE",
+          "DISAGREE",
+          "AGREE",
+          "AGREE"
+        ],
+        "status": "SETTLED",
+        "verdict": "PERMITTED"
+      },
+      {
+        "id": "ps-2",
+        "openTx": "0x21d88adbf15a090817dc13736e6967da77c4f29ee4818c62900a99388df660b3",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x6bbce32df7300dcef4bde9e9cdc179cb0588e98ea5c24ae02c0a4cbe7804b69b",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "votes": [
+          "AGREE",
+          "AGREE",
+          "IDLE",
+          "IDLE",
+          "AGREE"
+        ],
+        "status": "SETTLED",
+        "verdict": "PROHIBITED"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "ps-1",
+      "openTx": "0x3500cbeabc6b034d059a5829646fbc75915fae8629b19999efba11eb3ce48f55",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x43f2080617c98dbf30a8c39f01b87fba8cc03995adb7195d697b99ce8a778a12",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "votes": [
+        "AGREE",
+        "IDLE",
+        "DISAGREE",
+        "AGREE",
+        "AGREE"
+      ],
+      "status": "SETTLED",
+      "verdict": "PERMITTED",
+      "onChain": {
+        "id": "ps-1",
+        "status": "SETTLED",
+        "verdict": "PERMITTED",
+        "rationale": "The robots.txt file applies specific disallow rules for User-agent: *, but does not block the path /downloads/, meaning the generic crawler is permitted to fetch it.",
+        "source_quote": "User-agent: * Disallow: /~guido/orlijn/ Disallow: /webstats/",
+        "policy_url": "https://www.python.org/robots.txt",
+        "proposed_action": "A generic crawler using User-agent: * may fetch https://www.python.org/downloads/, a path not listed under Disallow for User-agent: *.",
+        "consensus_principle": "The verdict field must be exactly one of PERMITTED, PROHIBITED, or AMBIGUOUS, and must be identical between leader and validator. Quotes and rationale may differ in wording but must support the same verdict and be grounded in the fetched policy or robots text. If the source cannot be read or is not a policy, terms, or robots page, the verdict must be AMBIGUOUS. Do not invent quotes or legal conclusions beyond the provided text.",
+        "opener": "0xcd1dabf73cc80edee8ba664c34a5d636b6e407f9"
+      },
+      "openReceipt": {
+        "status_name": "FINALIZED",
+        "result_name": "MAJORITY_AGREE",
+        "votes": [
+          "AGREE",
+          "IDLE",
+          "IDLE",
+          "AGREE",
+          "AGREE"
+        ],
+        "leader_execution_result": "SUCCESS",
+        "finalized_line": true
+      },
+      "adjudicateReceipt": {
+        "status_name": "FINALIZED",
+        "result_name": "MAJORITY_AGREE",
+        "votes": [
+          "AGREE",
+          "IDLE",
+          "DISAGREE",
+          "AGREE",
+          "AGREE"
+        ],
+        "leader_execution_result": "SUCCESS",
+        "finalized_line": true
+      }
+    },
+    {
+      "id": "ps-2",
+      "openTx": "0x21d88adbf15a090817dc13736e6967da77c4f29ee4818c62900a99388df660b3",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x6bbce32df7300dcef4bde9e9cdc179cb0588e98ea5c24ae02c0a4cbe7804b69b",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "votes": [
+        "AGREE",
+        "AGREE",
+        "IDLE",
+        "IDLE",
+        "AGREE"
+      ],
+      "status": "SETTLED",
+      "verdict": "PROHIBITED",
+      "onChain": {
+        "id": "ps-2",
+        "status": "SETTLED",
+        "verdict": "PROHIBITED",
+        "rationale": "The robots.txt groups HTTrack with a rule of Disallow: /, which forbids crawling every path including the root. The proposed action claims the opposite, and nothing in the file gives HTTrack an Allow exception.",
+        "source_quote": "User-agent: HTTrack User-agent: puf User-agent: MSIECrawler Disallow: /",
+        "policy_url": "https://www.python.org/robots.txt",
+        "proposed_action": "The HTTrack crawler may fetch any path on python.org, including the site root, even though this robots.txt file lists Disallow: / for the HTTrack user-agent.",
+        "consensus_principle": "The verdict field must be exactly one of PERMITTED, PROHIBITED, or AMBIGUOUS, and must be identical between leader and validator. Quotes and rationale may differ in wording but must support the same verdict and be grounded in the fetched policy or robots text. If the source cannot be read or is not a policy, terms, or robots page, the verdict must be AMBIGUOUS. Do not invent quotes or legal conclusions beyond the provided text.",
+        "opener": "0xcd1dabf73cc80edee8ba664c34a5d636b6e407f9"
+      },
+      "openReceipt": {
+        "status_name": "FINALIZED",
+        "result_name": "MAJORITY_AGREE",
+        "votes": [
+          "AGREE",
+          "AGREE",
+          "AGREE",
+          "AGREE",
+          "IDLE"
+        ],
+        "leader_execution_result": "SUCCESS",
+        "finalized_line": true
+      },
+      "adjudicateReceipt": {
+        "status_name": "FINALIZED",
+        "result_name": "MAJORITY_AGREE",
+        "votes": [
+          "AGREE",
+          "AGREE",
+          "IDLE",
+          "IDLE",
+          "AGREE"
+        ],
+        "leader_execution_result": "SUCCESS",
+        "finalized_line": true
+      }
+    }
+  ],
+  "views": {
+    "get_owner": "0xcd1dabf73cc80edee8ba664c34a5d636b6e407f9",
+    "case_count": 2,
+    "list_case_ids": [
+      "ps-1",
+      "ps-2"
+    ]
+  },
+  "explorerContract": "https://explorer-studio.genlayer.com/address/0x7E0142C5E1FBD3d0aD83BBC8f84E7f962c8AcbA3",
+  "explorerDeploy": "https://explorer-studio.genlayer.com/tx/0xcbab56c325e662d9f2913b92c8b3a9032c791377fd5a28dc608f7ba0adb515b5"
+}
